@@ -1,0 +1,47 @@
+model,params,context,lr,opt,scheduler,train_losses,test_ll,flops,time_consume,generate_text
+linear,"{'embed': 32, 'context': 16, 'lr': 0.003, 'sched': 'constant', 'opt': 'adam', 'batch': 16, 'epochs': 10}",16,0.003,adam,constant,"[2.350947380065918, 2.552802562713623, 2.544771671295166, 2.529550790786743, 2.5245277881622314, 2.202336311340332, 2.5967955589294434, 2.5327024459838867, 2.4148473739624023, 2.5062763690948486]",2.5117392868124027,67600,133.585275888443,"HAMLET:
+Yor e; g bl m t utl po m w RCllitr I
+Menervy d ippest iny t heseigouco s poo I there, le do, at
+Bll"
+linear,"{'embed': 64, 'context': 32, 'lr': 0.003, 'sched': 'constant', 'opt': 'sgd', 'batch': 32, 'epochs': 10}",32,0.003,sgd,constant,"[2.385540008544922, 2.414677381515503, 2.4147844314575195, 2.464212417602539, 2.4524173736572266, 2.3586158752441406, 2.42256498336792, 2.464379072189331, 2.4785690307617188, 2.552281618118286]",2.5064942091489746,268320,93.65501570701599,"HAMLET:
+
+I hbe-tayoun themoughe the, carr ase aree sond HABemo r brds loy! canold, imo o Bo shedr tel pesou"
+linear,"{'embed': 128, 'context': 64, 'lr': 0.002, 'sched': 'cosine', 'opt': 'sgd', 'batch': 64, 'epochs': 10}",64,0.002,sgd,cosine,"[2.457085609436035, 2.449213981628418, 2.4654078483581543, 2.4274380207061768, 2.4321963787078857, 2.4568583965301514, 2.4436752796173096, 2.464397668838501, 2.488374710083008, 2.422513008117676]",2.5062533921369243,1069120,143.05126905441284,"HAMLET:
+JUTos so ate he o
+
+KI yonences abe brd he Whtr h int wilas to ar whonst anqud end STEOULIIULY: bt
+H"
+linear,"{'embed': 256, 'context': 128, 'lr': 0.003, 'sched': 'cosine', 'opt': 'adam', 'batch': 128, 'epochs': 10}",128,0.003,adam,cosine,"[2.4619827270507812, 2.460533380508423, 2.4592020511627197, 2.4406850337982178, 2.4480972290039062, 2.4222400188446045, 2.452852487564087, 2.445913553237915, 2.452211618423462, 2.4305872917175293]",2.513797397865357,4268160,375.0792751312256,"HAMLET:
+
+The llith afutrimes t, sis ntik schisexerurert ut
+
+It whid, sound Baichin
+Wer ss kine Rers
+G vispy"
+mlp,"{'embed': 32, 'hidden': 32, 'layers': 3, 'activation': 'gelu', 'context': 32, 'lr': 0.003, 'sched': 'constant', 'opt': 'sgd', 'batch': 32, 'epochs': 10}",32,0.003,sgd,constant,"[2.4753692150115967, 2.411471128463745, 2.4446983337402344, 2.4236276149749756, 2.464784622192383, 2.3812713623046875, 2.4812724590301514, 2.4916086196899414, 2.462594985961914, 2.4846065044403076]",2.5081057743387576,270368,169.8425009250641,"HAMLET:
+
+LOford oreshor owoid wiod y-s INo aricencughe lot Aryout witoncoindarsutinand m t trsw!
+
+BRee
+
+COR"
+mlp,"{'embed': 64, 'hidden': 64, 'layers': 3, 'activation': 'relu', 'context': 64, 'lr': 0.003, 'sched': 'cosine', 'opt': 'adam', 'batch': 64, 'epochs': 10}",64,0.003,adam,cosine,"[2.4744770526885986, 2.4686992168426514, 2.4578399658203125, 2.5181314945220947, 2.472078561782837, 2.3850526809692383, 2.3940963745117188, 2.502256393432617, 2.4198994636535645, 2.4153130054473877]",2.513490175147612,1601600,281.3544008731842,"HAMLET:
+Thy t be bl ibend bure t muito war s t bu sswicorsstrshevere the hence paciled't ker im,
+mint
+DY:
+R"
+mlp,"{'embed': 128, 'hidden': 128, 'layers': 4, 'activation': 'gelu', 'context': 128, 'lr': 0.002, 'sched': 'cosine', 'opt': 'adam', 'batch': 32, 'epochs': 10}",128,0.002,adam,cosine,"[2.490281820297241, 2.4634430408477783, 2.490412950515747, 2.4593119621276855, 2.4613234996795654, 2.449856996536255, 2.4487249851226807, 2.4542949199676514, 2.4657678604125977, 2.4125568866729736]",2.518039225779226,12705920,1435.0098659992218,"HAMLET:
+HE:
+Frtomowin ty y s hoce Thesieralofid t mad thiaker nooes:
+CKINERuthe geanche ho s tout, nd qulth"
+mlp,"{'embed': 256, 'hidden': 256, 'layers': 5, 'activation': 'relu', 'context': 256, 'lr': 0.0015, 'sched': 'constant', 'opt': 'sgd', 'batch': 32, 'epochs': 10}",256,0.0015,sgd,constant,"[2.4845142364501953, 2.4589686393737793, 2.46966814994812, 2.43463397026062, 2.455172300338745, 2.445746898651123, 2.4580371379852295, 2.443324565887451, 2.4269766807556152, 2.4570868015289307]",2.5068862295698846,109592832,11124.479918956757,"HAMLET:
+RY are, me s fl itwh.
+A:
+AUTo beley out:
+ARDI'tcoresederatrers ferk:
+Fis lolyo
+ALA:
+OLAnol: CKEn is"
+attn,"{'embed': 32, 'heads': 1, 'context': 32, 'lr': 0.003, 'sched': 'cosine', 'opt': 'sgd', 'batch': 32, 'epochs': 10}",32,0.003,sgd,cosine,"[0.09862019121646881, 0.09013820439577103, 0.0941324234008789, 0.08252164721488953, 0.07122550904750824, 0.08971437066793442, 0.06834682077169418, 0.09094882756471634, 0.08001000434160233, 0.08601021021604538]",0.07966194103133005,799776,584.1488509178162,HAMLET:MMdMMTMMdrLMug:MMdLMddrdMd:My:M::M::M:::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+attn,"{'embed': 64, 'heads': 2, 'context': 64, 'lr': 0.003, 'sched': 'constant', 'opt': 'sgd', 'batch': 128, 'epochs': 10}",64,0.003,sgd,constant,"[0.16740119457244873, 0.05172470584511757, 0.04408373683691025, 0.04435496777296066, 0.05084411799907684, 0.03912532702088356, 0.043537646532058716, 0.04509967193007469, 0.041925184428691864, 0.042744819074869156]",0.041709594411450786,4767808,1462.8678510189056,HAMLET:WLMAM::M:MAWML:LMAAMLAWMAMWL::MAAWAW:WLM:WLAHAMAWMLWMLLMAxp'WHAPLAWMAAAMALAAZWMAALAPLALAAXAAALAAAAAA
+attn,"{'embed': 128, 'heads': 4, 'context': 128, 'lr': 0.0025, 'sched': 'cosine', 'opt': 'adam', 'batch': 64, 'epochs': 10}",128,0.0025,adam,cosine,"[0.03140890225768089, 0.01697492226958275, 0.024578668177127838, 0.02087009884417057, 0.019727513194084167, 0.016718192026019096, 0.02277822606265545, 0.02466728910803795, 0.01759178377687931, 0.017092714086174965]",0.020744859291204218,31645824,5610.2932641506195,HAMLET:ETMLMM:M:E:TMMMM:MLTMMLLMTMMT:LM:ML:TMM:MML:LMML:M::T:MTML:MTT:L:LTMT:MT:E:TT:M:MM:MLT:T:TMM:MTL:MMM

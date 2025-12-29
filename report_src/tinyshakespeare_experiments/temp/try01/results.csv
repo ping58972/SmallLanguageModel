@@ -1,0 +1,6 @@
+model,params,context,lr,scheduler,ll,flops
+linear,"{'embed': 64, 'context': 32, 'lr': 0.003, 'sched': 'cosine', 'batch': 64, 'epochs': 5}",32,0.003,cosine,2.5124525751816025,268320
+linear,"{'embed': 128, 'context': 64, 'lr': 0.003, 'sched': 'constant', 'batch': 64, 'epochs': 5}",64,0.003,constant,2.510082211223609,1069120
+mlp,"{'embed': 64, 'hidden': 128, 'layers': 3, 'context': 64, 'lr': 0.003, 'sched': 'cosine', 'batch': 64, 'epochs': 5}",64,0.003,cosine,2.512875019238724,3711040
+attn,"{'embed': 128, 'heads': 2, 'context': 64, 'lr': 0.003, 'sched': 'cosine', 'batch': 64, 'epochs': 5}",64,0.003,cosine,0.058101211766949074,15822912
+transformer,"{'embed': 128, 'layers': 2, 'heads': 2, 'context': 64, 'lr': 0.003, 'sched': 'cosine', 'batch': 64, 'epochs': 5}",64,0.003,cosine,0.029799788603607224,28545088

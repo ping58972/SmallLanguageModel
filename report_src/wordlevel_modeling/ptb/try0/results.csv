@@ -1,0 +1,7 @@
+model,params,context,lr,opt,scheduler,train_losses,test_ll,flops,time_consume,generate_text
+transformer,"{'embed': 16, 'layers': 3, 'heads': 4, 'mlp_ratio': 4, 'context': 16, 'lr': 0.003, 'sched': 'constant', 'opt': 'adam', 'batch': 32, 'epochs': 10}",16,0.003,adam,constant,"[0.12696461379528046, 0.12959127128124237, 0.12732326984405518, 0.04646831750869751, 0.16407546401023865, 0.17671656608581543, 0.09187300503253937, 0.08764956146478653, 0.09481972455978394, 0.15011774003505707]",0.12646460150704386,249376,12189.510914802551,"hamlet
+ et 
+ t toutesb un N otlis for N N vestsed sowrof paldy culientouncors thit asingalt fitesst vored <"
+model,params,context,lr,opt,scheduler,train_losses,test_ll,flops,time_consume,generate_text
+transformer,"{'embed': 16, 'layers': 3, 'heads': 4, 'mlp_ratio': 4, 'context': 16, 'lr': 0.003, 'sched': 'constant', 'opt': 'adam', 'batch': 32, 'epochs': 10}",16,0.003,adam,constant,"[0.03840953856706619, 0.091079942882061, 0.13580214977264404, 0.1944054812192917, 0.1251833438873291, 0.23743267357349396, 0.07021690905094147, 0.17069856822490692, 0.13330577313899994, 0.011006321758031845]",0.12514224382769534,249376,10918.289231061935,"hamlet
+cyeyeyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy"

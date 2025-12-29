@@ -1,0 +1,190 @@
+{
+    "linear": {
+        "sweep": [
+            {
+                "embed": 32,
+                "context": 16,
+                "lr": 0.003,
+                "sched": "constant",
+                "opt": "adam",
+                "batch": 16,
+                "epochs": 10
+            },
+            {
+                "embed": 64,
+                "context": 32,
+                "lr": 0.003,
+                "sched": "constant",
+                "opt": "sgd",
+                "batch": 32,
+                "epochs": 10
+            },
+            {
+                "embed": 128,
+                "context": 64,
+                "lr": 0.002,
+                "sched": "cosine",
+                "opt": "sgd",
+                "batch": 64,
+                "epochs": 10
+            },
+            {
+                "embed": 256,
+                "context": 128,
+                "lr": 0.003,
+                "sched": "cosine",
+                "opt": "adam",
+                "batch": 128,
+                "epochs": 10
+            }
+        ]
+    },
+    "mlp": {
+        "sweep": [
+            {
+                "embed": 32,
+                "hidden": 32,
+                "layers": 3,
+                "activation": "gelu",
+                "context": 32,
+                "lr": 0.003,
+                "sched": "constant",
+                "opt": "sgd",
+                "batch": 32,
+                "epochs": 10
+            },
+            {
+                "embed": 64,
+                "hidden": 64,
+                "layers": 4,
+                "activation": "relu",
+                "context": 32,
+                "lr": 0.003,
+                "sched": "cosine",
+                "opt": "adam",
+                "batch": 32,
+                "epochs": 10
+            },
+            {
+                "embed": 128,
+                "hidden": 128,
+                "layers": 6,
+                "activation": "gelu",
+                "context": 64,
+                "lr": 0.002,
+                "sched": "cosine",
+                "opt": "adam",
+                "batch": 32,
+                "epochs": 10
+            },
+            {
+                "embed": 256,
+                "hidden": 256,
+                "layers": 8,
+                "activation": "relu",
+                "context": 64,
+                "lr": 0.0015,
+                "sched": "constant",
+                "opt": "sgd",
+                "batch": 32,
+                "epochs": 10
+            }
+        ]
+    },
+    "attn": {
+        "sweep": [
+            {
+                "embed": 32,
+                "heads": 1,
+                "context": 16,
+                "lr": 0.003,
+                "sched": "cosine",
+                "opt": "sgd",
+                "batch": 32,
+                "epochs": 10
+            },
+            {
+                "embed": 64,
+                "heads": 2,
+                "context": 32,
+                "lr": 0.003,
+                "sched": "constant",
+                "opt": "sgd",
+                "batch": 32,
+                "epochs": 10
+            },
+            {
+                "embed": 128,
+                "heads": 4,
+                "context": 64,
+                "lr": 0.0025,
+                "sched": "cosine",
+                "opt": "adam",
+                "batch": 32,
+                "epochs": 10
+            },
+            {
+                "embed": 256,
+                "heads": 8,
+                "context": 128,
+                "lr": 0.002,
+                "sched": "cosine",
+                "opt": "adam",
+                "batch": 64,
+                "epochs": 10
+            }
+        ]
+    },
+    "transformer": {
+        "sweep": [
+            {
+                "embed": 16,
+                "layers": 2,
+                "heads": 2,
+                "mlp_ratio": 2,
+                "context": 32,
+                "lr": 0.003,
+                "sched": "constant",
+                "opt": "sgd",
+                "batch": 32,
+                "epochs": 10
+            },
+            {
+                "embed": 32,
+                "layers": 3,
+                "heads": 4,
+                "mlp_ratio": 4,
+                "context": 32,
+                "lr": 0.003,
+                "sched": "cosine",
+                "opt": "adam",
+                "batch": 32,
+                "epochs": 10
+            },
+            {
+                "embed": 64,
+                "layers": 6,
+                "heads": 8,
+                "mlp_ratio": 4,
+                "context": 32,
+                "lr": 0.0015,
+                "sched": "constant",
+                "opt": "sgd",
+                "batch": 32,
+                "epochs": 10
+            },
+            {
+                "embed": 128,
+                "layers": 8,
+                "heads": 16,
+                "mlp_ratio": 4,
+                "context": 32,
+                "lr": 0.002,
+                "sched": "constant",
+                "opt": "adam",
+                "batch": 32,
+                "epochs": 10
+            }
+        ]
+    }
+}

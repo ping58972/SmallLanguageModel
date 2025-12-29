@@ -1,0 +1,17 @@
+{
+    "family": "transformer",
+    "hp": {
+        "embed": 16,
+        "layers": 3,
+        "heads": 4,
+        "mlp_ratio": 4,
+        "context": 16,
+        "lr": 0.003,
+        "sched": "constant",
+        "opt": "adam",
+        "batch": 32,
+        "epochs": 10
+    },
+    "ll": 0.13334369588236855,
+    "context": 16
+}

@@ -1,0 +1,8 @@
+model,params,context,lr,opt,scheduler,train_losses,test_ll,flops,time_consume,generate_text
+model,params,context,lr,opt,scheduler,train_losses,test_ll,flops,time_consume,generate_text
+transformer,"{'embed': 16, 'layers': 2, 'heads': 2, 'mlp_ratio': 2, 'context': 8, 'lr': 0.003, 'sched': 'constant', 'opt': 'adam', 'batch': 32, 'epochs': 10}",8,0.003,adam,constant,"[0.2835511863231659, 0.43350711464881897, 0.32207825779914856, 0.307858407497406, 0.33948153257369995, 0.3090558648109436, 0.4004842936992645, 0.32593029737472534, 0.2711356580257416, 0.2841293513774872]",0.27776119731144483,102408,595.8402531147003,"HAMLET:.
+Am.
+He E them hid thevargind puthe thou Soein,
+Ablht pold ofling Yisgeree. Bute! don thou 
+IULIUUI"
+transformer,"{'embed': 32, 'layers': 2, 'heads': 2, 'mlp_ratio': 2, 'context': 16, 'lr': 0.003, 'sched': 'constant', 'opt': 'adam', 'batch': 32, 'epochs': 10}",16,0.003,adam,constant,"[0.16391682624816895, 0.0963766798377037, 0.19019486010074615, 0.1966390311717987, 0.204939603805542, 0.2136315405368805, 0.1741655021905899, 0.10210287570953369, 0.1912790983915329, 0.10533510148525238]",0.13380338578835266,605200,1133.5777411460876,HAMLET:HTA;;HHT;HKKMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMHUUUUUAAAAKKKKKKKKKKKKKKKNLNEN::::::::::::::

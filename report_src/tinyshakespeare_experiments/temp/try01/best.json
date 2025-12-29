@@ -1,0 +1,15 @@
+{
+    "family": "transformer",
+    "hp": {
+        "embed": 128,
+        "layers": 2,
+        "heads": 2,
+        "context": 64,
+        "lr": 0.003,
+        "sched": "cosine",
+        "batch": 64,
+        "epochs": 5
+    },
+    "ll": 0.029799788603607224,
+    "context": 64
+}

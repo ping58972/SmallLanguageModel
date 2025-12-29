@@ -1,0 +1,32 @@
+model,params,context,lr,opt,scheduler,train_losses,test_ll,flops,time_consume,generate_text
+transformer,"{'embed': 16, 'layers': 2, 'heads': 2, 'mlp_ratio': 2, 'context': 8, 'lr': 0.003, 'sched': 'constant', 'opt': 'adam', 'batch': 32, 'epochs': 10}",8,0.003,adam,constant,"[0.3631313145160675, 0.3745102882385254, 0.3079597055912018, 0.29546019434928894, 0.2752853035926819, 0.25329822301864624, 0.36555778980255127, 0.2717543840408325, 0.35943910479545593, 0.37151795625686646]",0.2783423171062535,102408,599.9684529304504,"HAMLET:A:
+I whis than:
+Cat Cort sollif wame.
+
+GUOLAFBINCA:
+
+KINGLETT:
+CAS:
+Mingngcenes prord noRD
+So, ser s"
+transformer,"{'embed': 32, 'layers': 3, 'heads': 4, 'mlp_ratio': 2, 'context': 8, 'lr': 0.003, 'sched': 'cosine', 'opt': 'adam', 'batch': 32, 'epochs': 10}",8,0.003,adam,cosine,"[0.19098041951656342, 0.2065466344356537, 0.26045048236846924, 0.3237086534500122, 0.21600840985774994, 0.2642071545124054, 0.2858406603336334, 0.21387918293476105, 0.24558883905410767, 0.12309582531452179]",0.24229745636480526,404232,1261.2215139865875,"HAMLET:IO:
+Th't; you capn ormy,
+Whone, I brook:
+The nobrift:
+Thin to up this paces?
+
+For of you deat's me'e"
+model,params,context,lr,opt,scheduler,train_losses,test_ll,flops,time_consume,generate_text
+transformer,"{'embed': 16, 'layers': 2, 'heads': 2, 'mlp_ratio': 2, 'context': 8, 'lr': 0.003, 'sched': 'constant', 'opt': 'adam', 'batch': 32, 'epochs': 10}",8,0.003,adam,constant,"[0.3067750036716461, 0.2914506494998932, 0.3255062699317932, 0.36001747846603394, 0.3728558421134949, 0.2800348401069641, 0.29064643383026123, 0.3262903392314911, 0.43536219000816345, 0.2738809287548065]",0.28486575639097517,102408,585.1803152561188,"HAMLET::
+Wousher,
+Shen wath.
+I prasrat,-he thout wolth tarvathcd mautill us's the on hotove pa, you mand, y"
+transformer,"{'embed': 32, 'layers': 3, 'heads': 4, 'mlp_ratio': 2, 'context': 8, 'lr': 0.003, 'sched': 'cosine', 'opt': 'adam', 'batch': 32, 'epochs': 10}",8,0.003,adam,cosine,"[0.24031583964824677, 0.27452585101127625, 0.21402716636657715, 0.2470482885837555, 0.188803568482399, 0.12415190041065216, 0.2348632663488388, 0.24864903092384338, 0.17857392132282257, 0.24571631848812103]",0.24313954608258578,404232,1245.5319139957428,"HAMLET:A:
+What Farst lois in word';
+The and ence!
+
+CORIOLANUS:
+With stal ner and in,
+Vy not
+And preson,
+I w"
