@@ -124,3 +124,14 @@ Built a PyTorch small-language-model experimentation framework with linear, MLP,
 ## License and attribution
 
 This repository contains coursework implementation and locally stored dataset splits. Respect the originating dataset licenses and course policies when reusing the materials. The assignment handout and report submission are deliberately not included in this public repository.
+
+## Skills and technologies demonstrated
+
+- Python and PyTorch model implementation.
+- Character-level and corpus-based language-model experimentation.
+- Linear, MLP, self-attention, and Transformer architecture design.
+- Token/position embeddings, vocabulary logits, autoregressive sampling, and cross-entropy evaluation.
+- Hyperparameter sweeps across embedding size, depth, attention heads, context length, optimizers, learning rates, and batch size.
+- Adam, momentum SGD, constant/cosine scheduling, CUDA-aware device selection, and approximate compute analysis.
+- Reproducible experiment drivers, CSV logging, plots, saved configurations, notebooks, and generated text artifacts.
+- Software-engineering practices including modular Python files, command-line execution, virtual environments, and evidence-based interpretation of limitations.
